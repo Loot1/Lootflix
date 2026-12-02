@@ -973,6 +973,26 @@
       "recentlyWatched": false,
       "note": null,
       "commentaire": null
+    },
+    {
+      "tmdbId": 80307,
+      "mediaType": "tv",
+      "titleHint": "Bodyguard",
+      "types": [],
+      "favorite": false,
+      "recentlyWatched": true,
+      "note": null,
+      "commentaire": null
+    },
+    {
+      "tmdbId": 222766,
+      "mediaType": "tv",
+      "titleHint": "Chacal",
+      "types": [],
+      "favorite": false,
+      "recentlyWatched": true,
+      "note": null,
+      "commentaire": null
     }
   ]
 }

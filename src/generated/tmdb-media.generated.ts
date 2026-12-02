@@ -25,7 +25,7 @@ export type GeneratedMedia = {
     commentaire: string | null
 }
 
-export const generatedAt = "2026-08-10T10:42:52.298Z"
+export const generatedAt = "2026-12-02T18:00:56.321Z"
 
 export const generatedMedia: GeneratedMedia[] = [
     {
@@ -36,14 +36,14 @@ export const generatedMedia: GeneratedMedia[] = [
         "originalTitle": "9-1-1",
         "overview": "Du service d'appels d'urgences 911 aux pompiers, secouristes ou policiers, tous ces intervenants sont constamment sous pression, confrontés quotidiennement à des situations stupéfiantes, effrayantes, et parfois même choquantes. S'ils ont pour mission de voler au secours des personnes en danger, ces héros de l'ombre doivent aussi trouver le temps de résoudre les problèmes de leurs propres vies…",
         "firstReleaseDate": "2018-01-03",
-        "lastReleaseDate": "2026-05-07",
+        "lastReleaseDate": "2026-11-19",
         "status": "Returning Series",
         "genres": [
             "Drame",
             "Crime",
             "Action & Adventure"
         ],
-        "voteAverage": 8.224,
+        "voteAverage": 8.219,
         "originCountries": [
             "US"
         ],
@@ -58,10 +58,10 @@ export const generatedMedia: GeneratedMedia[] = [
             "Kenneth Choi",
             "Ryan Guzman",
             "Corinne Massiah",
-            "Elijah M. Cooper"
+            "Gavin McHugh"
         ],
         "numberOfSeasons": 10,
-        "numberOfEpisodes": 143,
+        "numberOfEpisodes": 150,
         "runtimeMinutes": null,
         "posterPath": "/generated/images/9-1-1-75219-poster.jpg",
         "backdropPath": "/generated/images/9-1-1-75219-backdrop.jpg",
@@ -86,7 +86,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 6.52,
+        "voteAverage": 6.511,
         "originCountries": [
             "US"
         ],
@@ -127,7 +127,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Science-Fiction & Fantastique"
         ],
-        "voteAverage": 7.523,
+        "voteAverage": 7.5,
         "originCountries": [
             "US"
         ],
@@ -166,7 +166,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Action & Adventure"
         ],
-        "voteAverage": 6.835,
+        "voteAverage": 6.839,
         "originCountries": [
             "US"
         ],
@@ -208,7 +208,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Science-Fiction & Fantastique",
             "Action & Adventure"
         ],
-        "voteAverage": 6.837,
+        "voteAverage": 6.775,
         "originCountries": [
             "US"
         ],
@@ -250,7 +250,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Mystère"
         ],
-        "voteAverage": 7.632,
+        "voteAverage": 7.627,
         "originCountries": [
             "US"
         ],
@@ -291,7 +291,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Action & Adventure"
         ],
-        "voteAverage": 7.375,
+        "voteAverage": 7.4,
         "originCountries": [
             "US"
         ],
@@ -318,6 +318,48 @@ export const generatedMedia: GeneratedMedia[] = [
         "commentaire": "Une série avec des mystères incroyables, j'aime toujours quand le côté 'criminel' est davantage montré dans les séries policières. La personnage principale, Jane, est très bien jouée et crée un véritable équilibre dans la série. Je suis tout de même content que Rich ait rejoint l'équipe au bout de quelques temps car il apporte une touche de joie de vivre nécessaire."
     },
     {
+        "tmdbId": 80307,
+        "mediaType": "tv",
+        "slug": "bodyguard",
+        "title": "Bodyguard",
+        "originalTitle": "Bodyguard",
+        "overview": "Après avoir fait échouer un attentat, un ancien militaire se voit assigner la protection d'une femme politique partisane d'un conflit qu'il ne connaît que trop bien.",
+        "firstReleaseDate": "2018-08-26",
+        "lastReleaseDate": "2018-09-23",
+        "status": "Ended",
+        "genres": [
+            "Crime",
+            "Drame",
+            "War & Politics",
+            "Mystère"
+        ],
+        "voteAverage": 7.764,
+        "originCountries": [
+            "GB"
+        ],
+        "spokenLanguages": [
+            "English"
+        ],
+        "topCast": [
+            "Richard Madden",
+            "Keeley Hawes",
+            "Sophie Rundle",
+            "Gina McKee",
+            "Pippa Haywood",
+            "Stuart Bowman",
+            "Paul Ready",
+            "Ash Tandon"
+        ],
+        "numberOfSeasons": 1,
+        "numberOfEpisodes": 6,
+        "runtimeMinutes": 60,
+        "posterPath": "/generated/images/bodyguard-80307-poster.jpg",
+        "backdropPath": "/generated/images/bodyguard-80307-backdrop.jpg",
+        "types": [],
+        "note": null,
+        "commentaire": null
+    },
+    {
         "tmdbId": 1911,
         "mediaType": "tv",
         "slug": "bones",
@@ -331,7 +373,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 8.184,
+        "voteAverage": 8.166,
         "originCountries": [
             "US"
         ],
@@ -366,31 +408,31 @@ export const generatedMedia: GeneratedMedia[] = [
         "originalTitle": "Cat's Eyes",
         "overview": "En 2023, Alexia, Tam et Sylia se retrouvent après des années de séparation. En même temps, un tableau ayant appartenu à leur père, disparu il y a plus de dix ans dans un mystérieux incendie dans sa galerie d'art, refait surface lors d'une prestigieuse exposition à la Tour Eiffel. Déterminées à découvrir la vérité, elles prennent tous les risques pour récupérer les tableaux...",
         "firstReleaseDate": "2024-11-06",
-        "lastReleaseDate": "2024-12-27",
+        "lastReleaseDate": "2026-11-09",
         "status": "Returning Series",
         "genres": [
             "Action & Adventure",
             "Comédie"
         ],
-        "voteAverage": 6.667,
+        "voteAverage": 6.763,
         "originCountries": [
             "FR"
         ],
         "spokenLanguages": [
-            "Français"
+            "français"
         ],
         "topCast": [
             "Constance Labbé",
             "Camille Lou",
             "Claire Romain",
             "MB14",
-            "Cindy Bruna",
+            "Shy'm",
             "Simon Ehrlacher",
-            "Carole Bouquet",
-            "Élodie Fontan"
+            "Tom Leeb",
+            "Juliette Plumecocq-Mech"
         ],
-        "numberOfSeasons": 1,
-        "numberOfEpisodes": 8,
+        "numberOfSeasons": 2,
+        "numberOfEpisodes": 16,
         "runtimeMinutes": 52,
         "posterPath": "/generated/images/cat-s-eyes-222176-poster.jpg",
         "backdropPath": "/generated/images/cat-s-eyes-222176-backdrop.jpg",
@@ -399,6 +441,46 @@ export const generatedMedia: GeneratedMedia[] = [
         ],
         "note": 9,
         "commentaire": "Très fan de l'animé, la série n'est pas une copie conforme et c'est sûrement pas plus mal. Elle a su s'adapter à son temps et proposer une intrigue plus moderne et plus réaliste que l'animé, j'ai hâte de voir la suite !"
+    },
+    {
+        "tmdbId": 222766,
+        "mediaType": "tv",
+        "slug": "chacal",
+        "title": "Chacal",
+        "originalTitle": "The Day of the Jackal",
+        "overview": "Le Chacal, un assassin solitaire, insaisissable, et particulièrement doué, se fait payer grassement pour abattre ses cibles. Il se trouve confronté à un officier des renseignements britanniques, une femme aussi tenace que lui, qui va se mettre à le traquer. Une course passionnante à travers l'Europe commence.",
+        "firstReleaseDate": "2024-11-07",
+        "lastReleaseDate": "2024-12-12",
+        "status": "Returning Series",
+        "genres": [
+            "Drame",
+            "Action & Adventure",
+            "Mystère"
+        ],
+        "voteAverage": 8.234,
+        "originCountries": [
+            "GB"
+        ],
+        "spokenLanguages": [
+            "English"
+        ],
+        "topCast": [
+            "Eddie Redmayne",
+            "Lashana Lynch",
+            "Eleanor Matsuura",
+            "Chukwudi Iwuji",
+            "Úrsula Corberó",
+            "Adoney Díaz Barajas",
+            "Rajko Radovic"
+        ],
+        "numberOfSeasons": 2,
+        "numberOfEpisodes": 10,
+        "runtimeMinutes": null,
+        "posterPath": "/generated/images/chacal-222766-poster.jpg",
+        "backdropPath": "/generated/images/chacal-222766-backdrop.jpg",
+        "types": [],
+        "note": null,
+        "commentaire": null
     },
     {
         "tmdbId": 32755,
@@ -414,7 +496,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 7.541,
+        "voteAverage": 7.556,
         "originCountries": [
             "US"
         ],
@@ -450,12 +532,12 @@ export const generatedMedia: GeneratedMedia[] = [
         "originalTitle": "Chicago Fire",
         "overview": "Un aperçu captivant de la vie de héros du quotidien engagés dans l'une des professions les plus nobles des États-Unis. Pour les pompiers, les secouristes et les ambulanciers de la caserne 51 de Chicago, aucun métier n'est plus stressant ni plus dangereux, mais en même temps aussi gratifiant et exaltant. Ces hommes et ces femmes courageux font partie de cette élite qui se jette tête la première dans le danger alors que tout le monde s'enfuit dans la direction opposée, et dont les actions font la différence entre la vie et la mort.",
         "firstReleaseDate": "2012-10-10",
-        "lastReleaseDate": "2026-05-13",
+        "lastReleaseDate": "2026-11-18",
         "status": "Returning Series",
         "genres": [
             "Drame"
         ],
-        "voteAverage": 8.407,
+        "voteAverage": 8.408,
         "originCountries": [
             "US"
         ],
@@ -469,10 +551,11 @@ export const generatedMedia: GeneratedMedia[] = [
             "Miranda Rae Mayo",
             "Hanako Greensmith",
             "Jocelyn Hudon",
+            "Brandon Larracuente",
             "Da'Vinchi"
         ],
         "numberOfSeasons": 15,
-        "numberOfEpisodes": 296,
+        "numberOfEpisodes": 305,
         "runtimeMinutes": 42,
         "posterPath": "/generated/images/chicago-fire-44006-poster.jpg",
         "backdropPath": "/generated/images/chicago-fire-44006-backdrop.jpg",
@@ -490,12 +573,12 @@ export const generatedMedia: GeneratedMedia[] = [
         "originalTitle": "Chicago Med",
         "overview": "Le quotidien mouvementé du personnel d'un des plus importants hôpitaux de Chicago. Leur mission : sauver des vies, en se confrontant aux cas médicaux les plus critiques. Seuls leur courage et leur compassion leur permet au quotidien de faire face aux challenges parfois insurmontables de la médecine, ainsi qu'aux dilemmes éthiques propres à leur noble discipline.",
         "firstReleaseDate": "2015-11-17",
-        "lastReleaseDate": "2026-05-13",
+        "lastReleaseDate": "2026-11-18",
         "status": "Returning Series",
         "genres": [
             "Drame"
         ],
-        "voteAverage": 8.258,
+        "voteAverage": 8.2,
         "originCountries": [
             "US"
         ],
@@ -512,7 +595,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Oliver Platt"
         ],
         "numberOfSeasons": 12,
-        "numberOfEpisodes": 220,
+        "numberOfEpisodes": 229,
         "runtimeMinutes": null,
         "posterPath": "/generated/images/chicago-med-62650-poster.jpg",
         "backdropPath": "/generated/images/chicago-med-62650-backdrop.jpg",
@@ -531,13 +614,13 @@ export const generatedMedia: GeneratedMedia[] = [
         "originalTitle": "Chicago P.D.",
         "overview": "Des officiers en uniforme qui patrouillent et combattent le crime dans la rue, aux membres de l'unité des renseignements affectés à des affaires majeures (crime organisé, trafic de drogue, homicides...), toutes les recrues du poste de police du district 21 de Chicago risquent quotidiennement leurs vies. Ces énormes responsabilités dépassent souvent le simple cadre professionnel et entâchent la sphère privée de ces hommes et de ces femmes d'exception.\n\nSpin-off de Chicago Fire centré sur une brigade de police de la ville.",
         "firstReleaseDate": "2014-01-08",
-        "lastReleaseDate": "2026-05-13",
+        "lastReleaseDate": "2026-11-18",
         "status": "Returning Series",
         "genres": [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 8.424,
+        "voteAverage": 8.4,
         "originCountries": [
             "US"
         ],
@@ -553,7 +636,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Amy Morton"
         ],
         "numberOfSeasons": 14,
-        "numberOfEpisodes": 265,
+        "numberOfEpisodes": 274,
         "runtimeMinutes": null,
         "posterPath": "/generated/images/chicago-police-department-58841-poster.jpg",
         "backdropPath": "/generated/images/chicago-police-department-58841-backdrop.jpg",
@@ -579,7 +662,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Comédie",
             "Drame"
         ],
-        "voteAverage": 7.705,
+        "voteAverage": 7.7,
         "originCountries": [
             "US"
         ],
@@ -622,7 +705,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Action & Adventure"
         ],
-        "voteAverage": 6.871,
+        "voteAverage": 6.86,
         "originCountries": [
             "US"
         ],
@@ -664,14 +747,14 @@ export const generatedMedia: GeneratedMedia[] = [
             "Action & Adventure",
             "Drame"
         ],
-        "voteAverage": 6.748,
+        "voteAverage": 6.8,
         "originCountries": [
             "IT",
             "US"
         ],
         "spokenLanguages": [
             "Italiano",
-            "Français",
+            "français",
             "English"
         ],
         "topCast": [
@@ -710,12 +793,12 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Science-Fiction & Fantastique"
         ],
-        "voteAverage": 6.659,
+        "voteAverage": 6.634,
         "originCountries": [
             "US"
         ],
         "spokenLanguages": [
-            "हिन्दी",
+            "हिंदी",
             "English"
         ],
         "topCast": [
@@ -725,7 +808,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Kashvi Majmundar",
             "Simran",
             "Saqib Saleem",
-            "Sikandar Kher",
+            "सिकंदर खेर",
             "Shivankit Singh Parihar"
         ],
         "numberOfSeasons": 1,
@@ -748,18 +831,18 @@ export const generatedMedia: GeneratedMedia[] = [
         "overview": "Irak, octobre 2016, veille de la bataille de Mossoul. Un commando des forces spéciales françaises est chargé de retrouver et d’exfiltrer de la ville la fille et le petit-fils d’un important Émir français de Daech qu’ils ont capturé et qui pose cette condition préalable à sa collaboration.",
         "firstReleaseDate": "2023-02-03",
         "lastReleaseDate": "2025-05-09",
-        "status": "Returning Series",
+        "status": "Ended",
         "genres": [
             "Drame",
             "War & Politics",
             "Action & Adventure"
         ],
-        "voteAverage": 8,
+        "voteAverage": 7.915,
         "originCountries": [
             "FR"
         ],
         "spokenLanguages": [
-            "Français"
+            "français"
         ],
         "topCast": [],
         "numberOfSeasons": 2,
@@ -785,7 +868,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Science-Fiction & Fantastique",
             "Drame"
         ],
-        "voteAverage": 6.854,
+        "voteAverage": 6.876,
         "originCountries": [
             "US"
         ],
@@ -826,7 +909,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Action & Adventure",
             "Drame"
         ],
-        "voteAverage": 6.9,
+        "voteAverage": 6.907,
         "originCountries": [
             "US"
         ],
@@ -867,7 +950,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Science-Fiction & Fantastique",
             "Drame"
         ],
-        "voteAverage": 7.2,
+        "voteAverage": 7.228,
         "originCountries": [
             "US"
         ],
@@ -909,7 +992,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "War & Politics"
         ],
-        "voteAverage": 7.153,
+        "voteAverage": 7.143,
         "originCountries": [
             "US"
         ],
@@ -950,7 +1033,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Science-Fiction & Fantastique"
         ],
-        "voteAverage": 7.616,
+        "voteAverage": 7.636,
         "originCountries": [
             "GB"
         ],
@@ -988,7 +1071,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Action & Adventure"
         ],
-        "voteAverage": 7.377,
+        "voteAverage": 7.368,
         "originCountries": [
             "US"
         ],
@@ -1016,14 +1099,14 @@ export const generatedMedia: GeneratedMedia[] = [
         "originalTitle": "FBI",
         "overview": "Les agents spéciaux de la branche new-yorkaise du FBI usent de tous leurs talents et leur expertise pour assurer la protection de la ville et du pays. Les membres de cette unité d'élite combattent aussi bien le terrorisme, le crime organisé que le contre-espionnage.",
         "firstReleaseDate": "2018-09-25",
-        "lastReleaseDate": "2026-05-18",
+        "lastReleaseDate": "2026-11-30",
         "status": "Returning Series",
         "genres": [
             "Crime",
             "Action & Adventure",
             "Drame"
         ],
-        "voteAverage": 7.921,
+        "voteAverage": 7.9,
         "originCountries": [
             "US"
         ],
@@ -1033,10 +1116,13 @@ export const generatedMedia: GeneratedMedia[] = [
         "topCast": [
             "Missy Peregrym",
             "Zeeko Zaki",
-            "Jeremy Sisto"
+            "John Boyd",
+            "Jeremy Sisto",
+            "Alana de la Garza",
+            "Juliana Aidén Martinez"
         ],
         "numberOfSeasons": 9,
-        "numberOfEpisodes": 158,
+        "numberOfEpisodes": 167,
         "runtimeMinutes": null,
         "posterPath": "/generated/images/fbi-80748-poster.jpg",
         "backdropPath": "/generated/images/fbi-80748-backdrop.jpg",
@@ -1060,7 +1146,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 7.554,
+        "voteAverage": 7.48,
         "originCountries": [
             "US"
         ],
@@ -1099,7 +1185,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Science-Fiction & Fantastique"
         ],
-        "voteAverage": 7.75,
+        "voteAverage": 7.736,
         "originCountries": [
             "US"
         ],
@@ -1148,14 +1234,14 @@ export const generatedMedia: GeneratedMedia[] = [
             "English"
         ],
         "topCast": [
-            "David Paetkau",
             "Enrico Colantoni",
             "Amy Jo Johnson",
             "Hugh Dillon",
-            "Sergio Di Zio",
             "Tattiawna Jones",
             "Jack Knight",
-            "Oluniké Adeliyi"
+            "Oluniké Adeliyi",
+            "David Paetkau",
+            "Sergio Di Zio"
         ],
         "numberOfSeasons": 5,
         "numberOfEpisodes": 75,
@@ -1182,7 +1268,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Crime"
         ],
-        "voteAverage": 7.243,
+        "voteAverage": 7.2,
         "originCountries": [
             "DE",
             "US",
@@ -1221,7 +1307,7 @@ export const generatedMedia: GeneratedMedia[] = [
         "genres": [
             "Drame"
         ],
-        "voteAverage": 8.454,
+        "voteAverage": 8.45,
         "originCountries": [
             "US"
         ],
@@ -1263,7 +1349,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Action & Adventure",
             "Drame"
         ],
-        "voteAverage": 7.44,
+        "voteAverage": 7.4,
         "originCountries": [
             "US"
         ],
@@ -1300,14 +1386,14 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Action & Adventure"
         ],
-        "voteAverage": 7.727,
+        "voteAverage": 7.733,
         "originCountries": [
             "US"
         ],
         "spokenLanguages": [
             "English",
-            "Español",
-            "Português"
+            "Português",
+            "Español"
         ],
         "topCast": [
             "Alex O'Loughlin",
@@ -1343,7 +1429,7 @@ export const generatedMedia: GeneratedMedia[] = [
         "genres": [
             "Drame"
         ],
-        "voteAverage": 8.57,
+        "voteAverage": 8.552,
         "originCountries": [
             "GB"
         ],
@@ -1386,7 +1472,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "War & Politics",
             "Crime"
         ],
-        "voteAverage": 7.592,
+        "voteAverage": 7.593,
         "originCountries": [
             "US"
         ],
@@ -1427,17 +1513,17 @@ export const generatedMedia: GeneratedMedia[] = [
             "Action & Adventure",
             "Drame"
         ],
-        "voteAverage": 7.679,
+        "voteAverage": 7.666,
         "originCountries": [
             "US"
         ],
         "spokenLanguages": [
             "العربية",
             "English",
-            "Français",
+            "français",
             "Deutsch",
             "日本語",
-            "Pусский",
+            "русский",
             "Español",
             "Türkçe"
         ],
@@ -1476,7 +1562,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 7.895,
+        "voteAverage": 7.9,
         "originCountries": [
             "US"
         ],
@@ -1515,7 +1601,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 6.917,
+        "voteAverage": 6.9,
         "originCountries": [
             "US"
         ],
@@ -1554,7 +1640,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 8.231,
+        "voteAverage": 8.229,
         "originCountries": [
             "ES"
         ],
@@ -1567,8 +1653,8 @@ export const generatedMedia: GeneratedMedia[] = [
             "Álvaro Morte",
             "Pedro Alonso",
             "Miguel Herrán",
-            "Esther Acebo",
             "Jaime Lorente",
+            "Esther Acebo",
             "Najwa Nimri"
         ],
         "numberOfSeasons": 3,
@@ -1586,17 +1672,17 @@ export const generatedMedia: GeneratedMedia[] = [
         "tmdbId": 203857,
         "mediaType": "tv",
         "slug": "la-diplomate",
-        "title": "La diplomate",
+        "title": "La Diplomate",
         "originalTitle": "The Diplomat",
         "overview": "Pendant une crise internationale, une diplomate américaine jongle entre son poste d'ambassadrice au Royaume-Uni et son mariage sous tension avec une star de la politique.",
         "firstReleaseDate": "2023-04-20",
-        "lastReleaseDate": "2025-10-16",
+        "lastReleaseDate": "2026-10-15",
         "status": "Returning Series",
         "genres": [
             "Drame",
             "War & Politics"
         ],
-        "voteAverage": 7.583,
+        "voteAverage": 7.651,
         "originCountries": [
             "US"
         ],
@@ -1606,13 +1692,15 @@ export const generatedMedia: GeneratedMedia[] = [
         "topCast": [
             "Keri Russell",
             "Rufus Sewell",
-            "David Gyasi",
             "Ali Ahn",
             "Rory Kinnear",
-            "Ato Essandoh"
+            "Ato Essandoh",
+            "Bradley Whitford",
+            "Allison Janney",
+            "Nana Mensah"
         ],
-        "numberOfSeasons": 3,
-        "numberOfEpisodes": 22,
+        "numberOfSeasons": 4,
+        "numberOfEpisodes": 30,
         "runtimeMinutes": null,
         "posterPath": "/generated/images/la-diplomate-203857-poster.jpg",
         "backdropPath": "/generated/images/la-diplomate-203857-backdrop.jpg",
@@ -1636,7 +1724,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 6.134,
+        "voteAverage": 6.1,
         "originCountries": [
             "US"
         ],
@@ -1670,13 +1758,13 @@ export const generatedMedia: GeneratedMedia[] = [
         "originalTitle": "Lioness",
         "overview": "Cruz Manuelos, une jeune Marine un peu brutale mais passionnée, a été recrutée pour rejoindre la mission Lioness afin d'aider à démanteler une organisation terroriste. Joe, la cheffe de station du programme Lioness, est chargée de former, de gérer et de diriger ces agents féminins infiltrés.",
         "firstReleaseDate": "2023-07-23",
-        "lastReleaseDate": "2026-08-02",
+        "lastReleaseDate": "2026-09-20",
         "status": "Returning Series",
         "genres": [
             "Drame",
             "War & Politics"
         ],
-        "voteAverage": 8.021,
+        "voteAverage": 8.269,
         "originCountries": [
             "US"
         ],
@@ -1720,7 +1808,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Comédie",
             "Drame"
         ],
-        "voteAverage": 8.562,
+        "voteAverage": 8.545,
         "originCountries": [
             "US"
         ],
@@ -1762,7 +1850,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "War & Politics"
         ],
-        "voteAverage": 7,
+        "voteAverage": 7.011,
         "originCountries": [
             "US"
         ],
@@ -1804,7 +1892,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Science-Fiction & Fantastique",
             "Action & Adventure"
         ],
-        "voteAverage": 7.485,
+        "voteAverage": 7.482,
         "originCountries": [
             "US"
         ],
@@ -1846,7 +1934,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Action & Adventure",
             "Comédie"
         ],
-        "voteAverage": 6.268,
+        "voteAverage": 6.25,
         "originCountries": [
             "US"
         ],
@@ -1889,7 +1977,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Comédie",
             "Drame"
         ],
-        "voteAverage": 6.582,
+        "voteAverage": 6.585,
         "originCountries": [
             "US"
         ],
@@ -1919,23 +2007,31 @@ export const generatedMedia: GeneratedMedia[] = [
         "originalTitle": "NCIS",
         "overview": "L'agent spécial Leroy Jethro Gibbs, de la Section criminelle de la Gendarmerie maritime, dirige un groupe de personnes aux personnalités colorées qui enquête sur les crimes. Ceux-ci vont du meurtre et de l'espionnage au terrorisme, et sont reliés de manière assurée au personnel du corps de la Marine. L'équipe est composée d'Anthony DiNozzo, un ex-inspecteur plein d'esprit spécialisé en homicides, d'Abby Sciuto, l'excentrique spécialiste d'enquête en technique de laboratoire, de Timothy McGee, brillant lorsqu'inquiet, et de Ziva David, ex-officier de liaison du Mossad. Le Dr Donald \"Ducky\" Mallard contribue à la résolution de cas grâce à sa grande expérience dans le domaine de la médecine légale.",
         "firstReleaseDate": "2003-09-23",
-        "lastReleaseDate": "2026-05-12",
+        "lastReleaseDate": "2026-11-17",
         "status": "Returning Series",
         "genres": [
             "Crime",
             "Drame",
             "Action & Adventure"
         ],
-        "voteAverage": 7.608,
+        "voteAverage": 7.603,
         "originCountries": [
             "US"
         ],
         "spokenLanguages": [
             "English"
         ],
-        "topCast": [],
+        "topCast": [
+            "Sean Murray",
+            "Michael Weatherly",
+            "Wilmer Valderrama",
+            "Katrina Law",
+            "Brian Dietzen",
+            "Diona Reasonover",
+            "Gary Cole"
+        ],
         "numberOfSeasons": 24,
-        "numberOfEpisodes": 508,
+        "numberOfEpisodes": 527,
         "runtimeMinutes": null,
         "posterPath": "/generated/images/ncis-enquetes-speciales-4614-poster.jpg",
         "backdropPath": "/generated/images/ncis-enquetes-speciales-4614-backdrop.jpg",
@@ -1959,7 +2055,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 7.707,
+        "voteAverage": 7.753,
         "originCountries": [
             "US"
         ],
@@ -2001,7 +2097,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Mystère"
         ],
-        "voteAverage": 7.53,
+        "voteAverage": 7.532,
         "originCountries": [
             "US"
         ],
@@ -2043,7 +2139,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Action & Adventure"
         ],
-        "voteAverage": 7.275,
+        "voteAverage": 7.294,
         "originCountries": [
             "US"
         ],
@@ -2084,7 +2180,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 7.507,
+        "voteAverage": 7.571,
         "originCountries": [
             "US"
         ],
@@ -2121,12 +2217,13 @@ export const generatedMedia: GeneratedMedia[] = [
         "lastReleaseDate": "2016-06-21",
         "status": "Ended",
         "genres": [
-            "Drame",
             "Action & Adventure",
             "Crime",
-            "Science-Fiction & Fantastique"
+            "Science-Fiction & Fantastique",
+            "Drame",
+            "Mystère"
         ],
-        "voteAverage": 8.1,
+        "voteAverage": 8.098,
         "originCountries": [
             "US"
         ],
@@ -2166,7 +2263,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Mystère"
         ],
-        "voteAverage": 6.537,
+        "voteAverage": 6.535,
         "originCountries": [
             "US"
         ],
@@ -2201,14 +2298,13 @@ export const generatedMedia: GeneratedMedia[] = [
         "originalTitle": "Reacher",
         "overview": "Ancien officier de Police Militaire, Jack Reacher est arrêté pour un meurtre qu'il n'a pas commis et découvre une conspiration sanglante où baignent flics véreux, hommes d'affaire louches et politiciens corrompus. Avec son astuce pour seule arme, il va déjouer ce qui se trame à Margrave en Géorgie.",
         "firstReleaseDate": "2022-02-03",
-        "lastReleaseDate": "2025-03-27",
+        "lastReleaseDate": "2026-09-16",
         "status": "Returning Series",
         "genres": [
             "Action & Adventure",
-            "Drame",
             "Crime"
         ],
-        "voteAverage": 8.077,
+        "voteAverage": 8.124,
         "originCountries": [
             "US"
         ],
@@ -2245,7 +2341,7 @@ export const generatedMedia: GeneratedMedia[] = [
         "genres": [
             "Drame"
         ],
-        "voteAverage": 6.511,
+        "voteAverage": 6.525,
         "originCountries": [
             "US"
         ],
@@ -2285,7 +2381,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Action & Adventure",
             "Drame"
         ],
-        "voteAverage": 8.041,
+        "voteAverage": 8.021,
         "originCountries": [
             "US"
         ],
@@ -2326,7 +2422,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Science-Fiction & Fantastique",
             "Drame"
         ],
-        "voteAverage": 6.992,
+        "voteAverage": 7.06,
         "originCountries": [
             "CA"
         ],
@@ -2368,7 +2464,7 @@ export const generatedMedia: GeneratedMedia[] = [
         "genres": [
             "Drame"
         ],
-        "voteAverage": 7.198,
+        "voteAverage": 7.189,
         "originCountries": [
             "US"
         ],
@@ -2411,7 +2507,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Crime"
         ],
-        "voteAverage": 8.201,
+        "voteAverage": 8.191,
         "originCountries": [
             "US"
         ],
@@ -2452,7 +2548,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Comédie",
             "Drame"
         ],
-        "voteAverage": 8.197,
+        "voteAverage": 8.186,
         "originCountries": [
             "GB"
         ],
@@ -2493,7 +2589,7 @@ export const generatedMedia: GeneratedMedia[] = [
         "genres": [
             "Drame"
         ],
-        "voteAverage": 6.676,
+        "voteAverage": 6.715,
         "originCountries": [
             "CA"
         ],
@@ -2535,12 +2631,12 @@ export const generatedMedia: GeneratedMedia[] = [
         "genres": [
             "Comédie"
         ],
-        "voteAverage": 6.357,
+        "voteAverage": 6.4,
         "originCountries": [
             "FR"
         ],
         "spokenLanguages": [
-            "Français"
+            "français"
         ],
         "topCast": [
             "Léa Drucker",
@@ -2576,7 +2672,7 @@ export const generatedMedia: GeneratedMedia[] = [
         "genres": [
             "Drame"
         ],
-        "voteAverage": 8.219,
+        "voteAverage": 8.221,
         "originCountries": [
             "US"
         ],
@@ -2659,7 +2755,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Science-Fiction & Fantastique"
         ],
-        "voteAverage": 8.1,
+        "voteAverage": 8,
         "originCountries": [
             "US"
         ],
@@ -2699,7 +2795,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Comédie"
         ],
-        "voteAverage": 6.474,
+        "voteAverage": 6.5,
         "originCountries": [
             "US"
         ],
@@ -2737,15 +2833,15 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Mystère"
         ],
-        "voteAverage": 7.2,
+        "voteAverage": 7.283,
         "originCountries": [
             "US"
         ],
         "spokenLanguages": [
-            "العربية",
             "English",
+            "العربية",
             "فارسی",
-            "Pусский"
+            "русский"
         ],
         "topCast": [
             "Michael Fassbender",
@@ -2780,12 +2876,12 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 7.9,
+        "voteAverage": 7.901,
         "originCountries": [
             "US"
         ],
         "spokenLanguages": [
-            "Pусский",
+            "русский",
             "English"
         ],
         "topCast": [
@@ -2819,7 +2915,7 @@ export const generatedMedia: GeneratedMedia[] = [
         "genres": [
             "Drame"
         ],
-        "voteAverage": 7.034,
+        "voteAverage": 6.951,
         "originCountries": [
             "US"
         ],
@@ -2862,7 +2958,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Mystère"
         ],
-        "voteAverage": 7.6,
+        "voteAverage": 7.604,
         "originCountries": [
             "GB"
         ],
@@ -2871,8 +2967,8 @@ export const generatedMedia: GeneratedMedia[] = [
         ],
         "topCast": [
             "Holliday Grainger",
-            "Ron Perlman",
             "Ben Miles",
+            "Ron Perlman",
             "Paapa Essiedu",
             "Indira Varma",
             "Tessa Wong",
@@ -2903,7 +2999,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Science-Fiction & Fantastique"
         ],
-        "voteAverage": 6.878,
+        "voteAverage": 6.888,
         "originCountries": [
             "US"
         ],
@@ -2946,7 +3042,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Mystère"
         ],
-        "voteAverage": 7.694,
+        "voteAverage": 7.674,
         "originCountries": [
             "US"
         ],
@@ -2963,7 +3059,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "David Lyons",
             "Jennifer Morrison"
         ],
-        "numberOfSeasons": 3,
+        "numberOfSeasons": 4,
         "numberOfEpisodes": 30,
         "runtimeMinutes": null,
         "posterPath": "/generated/images/the-night-agent-129552-poster.jpg",
@@ -2989,7 +3085,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Action & Adventure"
         ],
-        "voteAverage": 7.471,
+        "voteAverage": 7.451,
         "originCountries": [
             "US"
         ],
@@ -3029,16 +3125,16 @@ export const generatedMedia: GeneratedMedia[] = [
             "Crime",
             "Drame"
         ],
-        "voteAverage": 7,
+        "voteAverage": 6.802,
         "originCountries": [
             "US"
         ],
         "spokenLanguages": [
-            "Français",
+            "français",
             "English"
         ],
         "topCast": [
-            "Niecy Nash",
+            "Niecy Nash-Betts",
             "Felix Solis",
             "James Lesure",
             "Britt Robertson",
@@ -3072,7 +3168,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Drame",
             "Comédie"
         ],
-        "voteAverage": 8.546,
+        "voteAverage": 8.53,
         "originCountries": [
             "US"
         ],
@@ -3084,13 +3180,10 @@ export const generatedMedia: GeneratedMedia[] = [
             "Melissa O'Neil",
             "Eric Winter",
             "Alyssa Diaz",
-            "Mekia Cox",
-            "Richard T. Jones",
-            "Shawn Ashmore",
-            "Jenna Dewan"
+            "Richard T. Jones"
         ],
         "numberOfSeasons": 9,
-        "numberOfEpisodes": 144,
+        "numberOfEpisodes": 145,
         "runtimeMinutes": null,
         "posterPath": "/generated/images/the-rookie-le-flic-de-los-angeles-79744-poster.jpg",
         "backdropPath": "/generated/images/the-rookie-le-flic-de-los-angeles-79744-backdrop.jpg",
@@ -3113,7 +3206,7 @@ export const generatedMedia: GeneratedMedia[] = [
         "genres": [
             "Drame"
         ],
-        "voteAverage": 7.625,
+        "voteAverage": 7.412,
         "originCountries": [
             "US"
         ],
@@ -3156,7 +3249,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Action & Adventure",
             "Crime"
         ],
-        "voteAverage": 7.02,
+        "voteAverage": 7,
         "originCountries": [
             "US"
         ],
@@ -3194,7 +3287,7 @@ export const generatedMedia: GeneratedMedia[] = [
         "genres": [
             "Drame"
         ],
-        "voteAverage": 6.343,
+        "voteAverage": 6.198,
         "originCountries": [
             "US"
         ],
@@ -3233,9 +3326,10 @@ export const generatedMedia: GeneratedMedia[] = [
         "lastReleaseDate": "2024-03-18",
         "status": "Ended",
         "genres": [
-            "Drame"
+            "Drame",
+            "Soap"
         ],
-        "voteAverage": 8.505,
+        "voteAverage": 8.488,
         "originCountries": [
             "SE"
         ],
@@ -3243,7 +3337,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "English",
             "Italiano",
             "Español",
-            "svenska"
+            "Svenska"
         ],
         "topCast": [
             "Edvin Ryding",
@@ -3278,7 +3372,7 @@ export const generatedMedia: GeneratedMedia[] = [
             "Action & Adventure",
             "Drame"
         ],
-        "voteAverage": 7.26,
+        "voteAverage": 7.252,
         "originCountries": [
             "US"
         ],
@@ -3340,6 +3434,8 @@ export const generatedSections = {
         "the-capture",
         "hanna",
         "killing-eve",
-        "reacher"
+        "reacher",
+        "bodyguard",
+        "chacal"
     ]
 }
